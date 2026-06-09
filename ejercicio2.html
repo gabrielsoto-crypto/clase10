@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 2 – Pseudoclases :active y Opacidad</title>
+  <link rel="stylesheet" href="css/ejercicio2.css">
+</head>
+<body>
+
+  <header class="lab-header">
+    <h1>Laboratorio N° 10 — Ejercicio 2</h1>
+    <p>Pseudoclases :hover, :active, :visited y Opacidad CSS</p>
+    <a class="back-btn" href="index.html">← Volver al índice</a>
+  </header>
+
+  <main>
+
+    <!-- ===== :active Pseudoclase ===== -->
+    <section class="seccion">
+      <h2>1. CSS :active Pseudoclase</h2>
+      <p class="desc">La pseudoclase <code>:active</code> aplica estilos al elemento en el momento que el usuario hace clic.</p>
+
+      <div class="demo-grupo">
+        <h3>Ejemplo 7 – Enlace activo con fondo amarillo</h3>
+        <p>Haz clic en el enlace y mantén presionado:</p>
+        <a class="demo-active" href="#">iestpmonfortianos.edu.pe</a><br>
+        <a class="demo-active" href="#">DSI</a><br>
+        <a class="demo-active" href="#">ET</a>
+        <pre class="codigo">a:active { background-color: yellow; }</pre>
+      </div>
+
+      <div class="demo-grupo">
+        <h3>Ejemplo 8 – Botón con :active (efecto press)</h3>
+        <h1>Demostración de :active</h1>
+        <p>La pseudoclase :active aplica estilos al botón activo:</p>
+        <button class="btn-active">Has clic aquí</button>
+        <pre class="codigo">button { background-color: #04AA6D; ... }
+button:active { background-color: pink; }</pre>
+      </div>
+
+      <div class="demo-grupo">
+        <h3>Ejemplo 9 – :active en p, h1 y a</h3>
+        <h1 class="active-demo-h1">Bienvenido a mi página de inicio</h1>
+        <div class="intro-div">
+          <h2>Mi nombre es Donald</h2>
+          <p id="hometown">Vivo en Patolandia.</p>
+          <p>Mi <b>mejor</b> amigo es Mickey</p>
+        </div>
+        <h2>Links:</h2>
+        <p>Aquí están mis sitios web favoritos:</p>
+        <a class="active-link" href="#">iestpmonfortianos.edu.pe</a>
+        <a class="active-link" href="#">disney.com</a>
+        <a class="active-link" href="#">wikipedia.org</a>
+        <p><b>Nota:</b> Haz clic en los párrafos, encabezados y links para ver el estilo.</p>
+        <pre class="codigo">p:active, h1:active, a:active { background-color: yellow; }</pre>
+      </div>
+
+      <div class="demo-grupo">
+        <h3>Ejemplo 10 – Estilos completos: :link, :visited, :hover, :active</h3>
+        <p>Coloca el cursor sobre el enlace y haz clic en él:</p>
+        <a class="full-link" href="#">iestpmonfortianos.edu.pe</a>
+        <pre class="codigo">a:link    { color: green; }
+a:visited { color: green; }
+a:hover   { color: red; }
+a:active  { color: yellow; }</pre>
+      </div>
+
+      <div class="demo-grupo">
+        <h3>Ejemplo 11 – Múltiples efectos en enlaces con clases</h3>
+        <p>Pasa el ratón por encima de los enlaces para ver cómo cambia su diseño:</p>
+        <p><a class="ex1" href="#">Este enlace cambia de color.</a></p>
+        <p><a class="ex2" href="#">Este enlace cambia el tamaño de la fuente.</a></p>
+        <p><a class="ex3" href="#">Este enlace cambia el color de fondo.</a></p>
+        <p><a class="ex4" href="#">Este enlace cambia la familia de fuentes.</a></p>
+        <p><a class="ex5" href="#">Este enlace cambia la decoración del texto.</a></p>
+        <pre class="codigo">a.ex1:hover, a.ex1:active { color: red; }
+a.ex2:hover, a.ex2:active { font-size: 150%; }
+a.ex3:hover, a.ex3:active { background: red; }
+a.ex4:hover, a.ex4:active { font-family: monospace; }
+a.ex5:hover, a.ex5:active { text-decoration: underline; }</pre>
+      </div>
+    </section>
+
+    <!-- ===== Opacidad ===== -->
+    <section class="seccion">
+      <h2>2. Opacidad de Imagen CSS (opacity)</h2>
+      <p class="desc">La propiedad <code>opacity</code> acepta valores de 0.0 (transparente) a 1.0 (opaco).</p>
+
+      <div class="demo-grupo">
+        <h3>Comparación de opacidades</h3>
+        <div class="opacity-demo">
+          <div class="op-box" style="opacity:0.2;">
+            <p>opacity: 0.2</p>
+          </div>
+          <div class="op-box" style="opacity:0.5;">
+            <p>opacity: 0.5</p>
+          </div>
+          <div class="op-box" style="opacity:1.0;">
+            <p>opacity: 1.0 (predeterminado)</p>
+          </div>
+        </div>
+        <pre class="codigo">img { opacity: 0.2; }
+img { opacity: 0.5; }
+img { opacity: 1.0; }</pre>
+      </div>
+
+      <div class="demo-grupo">
+        <h3>Efecto hover con opacidad en caja</h3>
+        <p>Pasa el cursor sobre el recuadro:</p>
+        <div class="opacity-hover-box">Pasa el cursor aquí</div>
+        <pre class="codigo">.caja { opacity: 1.0; transition: opacity .3s; }
+.caja:hover { opacity: 0.4; }</pre>
+      </div>
+
+      <div class="demo-grupo">
+        <h3>Texto con color semitransparente usando rgba</h3>
+        <p style="color: rgba(255,0,0,1.0);   font-size:1.1rem;">rgba(255,0,0, <b>1.0</b>) — totalmente opaco</p>
+        <p style="color: rgba(255,0,0,0.6);   font-size:1.1rem;">rgba(255,0,0, <b>0.6</b>) — 60% opaco</p>
+        <p style="color: rgba(255,0,0,0.2);   font-size:1.1rem;">rgba(255,0,0, <b>0.2</b>) — 20% opaco</p>
+        <pre class="codigo">color: rgba(255, 0, 0, 0.6);</pre>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="lab-footer">
+    <p>Laboratorio N° 10 — IESTP Misioneros Monfortianos 2026</p>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caso 6 – Tres Contenedores con Overflow y Sombras</title>
+  <link rel="stylesheet" href="css/caso6.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <a href="index.html">← Volver al índice</a>
+    <span>Laboratorio 10 — Caso N° 06</span>
+  </div>
+
+  <h1>Tres Contenedores: Overflow, Sombras de Texto y line-height</h1>
+
+  <div class="contenedores">
+
+    <!-- Div 1: overflow con puntos suspensivos, line-height 1.05, text-shadow rojo -->
+    <div id="div1">
+      <p>
+        <span class="destaque1">Este texto es especial</span>
+        y el resto es Lorem Ipsum para generar contenido que exceda el alto del contenedor.
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+        incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+        exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+        irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+        pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
+        deserunt mollit anim id est laborum.
+      </p>
+      <small class="div-label">Div 1 — overflow: hidden + ellipsis</small>
+    </div>
+
+    <!-- Div 2: overflow hidden sin puntos, line-height 1.10 -->
+    <div id="div2">
+      <p>
+        <span class="destaque2">Fragmento destacado en azul</span>
+        — Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque habitant
+        morbi tristique senectus et netus et malesuada fames ac turpis egestas. Vestibulum
+        tortor quam, feugiat vitae, ultricies eget, tempor sit amet, ante. Donec eu libero
+        sit amet quam egestas semper. Aenean ultricies mi vitae est. Mauris placerat
+        eleifend leo. Quisque sit amet est et sapien ullamcorper pharetra. Vestibulum erat
+        wisi, condimentum sed, commodo vitae.
+      </p>
+      <small class="div-label">Div 2 — overflow: hidden (sin puntos)</small>
+    </div>
+
+    <!-- Div 3: texto justificado, color #8B4513, line-height 1.20, sombra verde difuminada -->
+    <div id="div3">
+      <p>
+        Texto con alineación justificada y color sienna.
+        <span class="destaque3">Este fragmento tiene vapor verde</span>
+        detrás de sus letras gracias a text-shadow con radio alto.
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio.
+        Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh
+        elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed
+        augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla.
+      </p>
+      <small class="div-label">Div 3 — justificado + sombra verde difuminada</small>
+    </div>
+
+  </div>
+
+</body>
+</html>

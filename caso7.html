@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caso 7 – Fuente Lato con @font-face</title>
+  <link rel="stylesheet" href="css/caso7.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <a href="index.html">← Volver al índice</a>
+    <span>Laboratorio 10 — Caso N° 07</span>
+  </div>
+
+  <div class="contenido">
+    <h1>Bienvenido a CSS3 Tipografía</h1>
+    <h2>Fuente Lato aplicada con @font-face</h2>
+
+    <p>Este documento completo utiliza la fuente <strong>Lato</strong>, importada desde
+    Google Fonts mediante la regla <code>@font-face</code>. Lato es una tipografía de palo
+    seco (sans-serif) diseñada por Łukasz Dziedzic en 2010 y ofrece excelente legibilidad
+    en pantalla para textos de cuerpo y titulares.</p>
+
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+    incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud
+    exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+
+    <div class="code-block">
+      <p><strong>CSS usado:</strong></p>
+      <pre>@font-face {
+  font-family: 'Lato';
+  src: url('https://fonts.googleapis.com/css2?family=Lato&display=swap');
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  font-size: 18px;
+}</pre>
+    </div>
+
+    <h3>Variantes de peso</h3>
+    <p style="font-weight:300;">Lato Light (300) — Lorem ipsum dolor sit amet.</p>
+    <p style="font-weight:400;">Lato Regular (400) — Lorem ipsum dolor sit amet.</p>
+    <p style="font-weight:700;">Lato Bold (700) — Lorem ipsum dolor sit amet.</p>
+    <p style="font-weight:900;">Lato Black (900) — Lorem ipsum dolor sit amet.</p>
+  </div>
+
+</body>
+</html>

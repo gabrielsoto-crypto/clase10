@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 1 – Border, Sombras y Tipografías</title>
+  <link rel="stylesheet" href="css/ejercicio1.css">
+</head>
+<body>
+
+  <header class="lab-header">
+    <h1>Laboratorio N° 10 — Ejercicio 1</h1>
+    <p>Bloque de contenido: Bordes, Sombras y Tipografías (CSS3)</p>
+    <a class="back-btn" href="index.html">← Volver al índice</a>
+  </header>
+
+  <main>
+
+    <!-- ===== SECCIÓN 1: border-radius ===== -->
+    <section class="seccion">
+      <h2>1. Bordes Redondeados (border-radius)</h2>
+
+      <div class="demo-grupo">
+        <h3>Enunciado 1 – Un solo valor para los cuatro vértices</h3>
+        <div id="recuadro1">
+          <h4>Recuadro 1</h4>
+          <p>Podemos indicar un único valor que se asignará a los cuatro vértices.</p>
+        </div>
+        <pre class="codigo">border-radius: 20px;</pre>
+      </div>
+
+      <div class="demo-grupo">
+        <h3>Enunciado 2 – Valor distinto por vértice</h3>
+        <div id="recuadro2">
+          <h4>Recuadro 2</h4>
+          <p>Orden: superior-izquierda, superior-derecha, inferior-derecha, inferior-izquierda.</p>
+        </div>
+        <pre class="codigo">border-radius: 20px 40px 40px 20px;</pre>
+      </div>
+
+      <div class="demo-grupo">
+        <h3>Enunciado 3 – Propiedades individuales por esquina</h3>
+        <div id="recuadro3">
+          <h4>Recuadro 3</h4>
+          <p>Usando border-top-left-radius, border-top-right-radius, etc.</p>
+        </div>
+        <pre class="codigo">border-top-left-radius: 20px;
+border-top-right-radius: 20px;
+border-bottom-right-radius: 10px;
+border-bottom-left-radius: 10px;</pre>
+      </div>
+    </section>
+
+    <!-- ===== SECCIÓN 2: box-shadow ===== -->
+    <section class="seccion">
+      <h2>2. Sombras de Caja (box-shadow)</h2>
+
+      <div class="demo-grupo">
+        <h3>Enunciado 4 – Sombra exterior con desplazamiento</h3>
+        <div id="shadow1">
+          <h4>Recuadro 1</h4>
+          <p>Sombra positiva (derecha/abajo): <code>30px 10px 20px #aaa</code></p>
+        </div>
+        <div id="shadow2">
+          <h4>Recuadro 2</h4>
+          <p>Sombra negativa (izquierda/arriba): <code>-10px -10px 20px #aaa</code></p>
+        </div>
+        <pre class="codigo">box-shadow: 30px 10px 20px #aaa;   /* positivo → derecha/abajo */
+box-shadow: -10px -10px 20px #aaa; /* negativo → izquierda/arriba */</pre>
+      </div>
+
+      <div class="demo-grupo">
+        <h3>Enunciado 5 – Sombra interior (inset)</h3>
+        <div id="shadow3">
+          <h4>Recuadro con sombra interna roja</h4>
+          <p>La palabra <code>inset</code> convierte la sombra en interior.</p>
+        </div>
+        <pre class="codigo">box-shadow: 0px 0px 40px #f00 inset;</pre>
+      </div>
+
+      <div class="demo-grupo">
+        <h3>Enunciado 6 – Sombra interior + exterior combinadas</h3>
+        <div id="shadow4">
+          <h4>Sombra roja interna + amarilla externa</h4>
+          <p>Se separan los valores con coma.</p>
+        </div>
+        <pre class="codigo">box-shadow: 0px 0px 40px #f00 inset,
+            0px 0px 40px #ff0;</pre>
+      </div>
+
+      <div class="demo-grupo">
+        <h3>Enunciado 7 – Sombra con transparencia (rgba)</h3>
+        <div id="shadow5">
+          <h4>Sombra roja semi-transparente</h4>
+          <p>El cuarto parámetro de rgba controla la opacidad (0 = transparente, 1 = opaco).</p>
+        </div>
+        <pre class="codigo">box-shadow: 30px 30px 30px rgba(255,0,0,0.5);</pre>
+      </div>
+    </section>
+
+    <!-- ===== SECCIÓN 3: text-shadow ===== -->
+    <section class="seccion">
+      <h2>3. Sombras de Texto (text-shadow)</h2>
+
+      <div class="demo-grupo">
+        <h3>Enunciado 8 – Sombra inferior-derecha</h3>
+        <h1 id="titulo1">Título sombreado</h1>
+        <pre class="codigo">text-shadow: 5px 5px 5px #aaa;</pre>
+      </div>
+
+      <div class="demo-grupo">
+        <h3>Sombra superior-izquierda</h3>
+        <h1 id="titulo2">Título sombreado</h1>
+        <pre class="codigo">text-shadow: -5px -5px 5px #aaa;</pre>
+      </div>
+
+      <div class="demo-grupo">
+        <h3>Múltiples sombras de colores</h3>
+        <h1 id="titulo3">Título sombreado</h1>
+        <pre class="codigo">text-shadow: 3px 3px 5px #f00,
+             6px 6px 5px #0f0,
+             9px 9px 5px #00f;</pre>
+      </div>
+    </section>
+
+    <!-- ===== SECCIÓN 4: Tipografías con @font-face ===== -->
+    <section class="seccion">
+      <h2>4. Tipografías Personalizadas (@font-face / Google Fonts)</h2>
+
+      <div class="demo-grupo">
+        <h3>Ejemplo 9 – Open Sans aplicado al cuerpo</h3>
+        <div class="font-demo font-opensans">
+          <h4>Bienvenido a CSS3 Tipografía</h4>
+          <p>Este párrafo usa la fuente <em>Open Sans</em> importada desde Google Fonts.</p>
+        </div>
+      </div>
+
+      <div class="demo-grupo">
+        <h3>Ejemplo 10 – Combinación Merriweather + Roboto</h3>
+        <div class="font-demo">
+          <h4 class="font-merriweather">Título elegante con Merriweather</h4>
+          <p class="font-roboto">Texto del cuerpo legible con Roboto.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECCIÓN 5: Pseudoclase :hover ===== -->
+    <section class="seccion">
+      <h2>5. Pseudoclase :hover</h2>
+
+      <div class="demo-grupo">
+        <h3>Ejemplo – Enlace con efecto hover (fondo amarillo)</h3>
+        <p>Los enlaces cambian de fondo al pasar el cursor:</p>
+        <a class="demo-link-hover" href="#">iestpmonfortianos.edu.pe</a>
+        <a class="demo-link-hover" href="#">wikipedia.org</a>
+        <pre class="codigo">a:hover { background-color: yellow; font-size: 18px; }</pre>
+      </div>
+
+      <div class="demo-grupo">
+        <h3>Ejemplo – :hover con múltiples propiedades</h3>
+        <p>Pasa el ratón sobre cada enlace:</p>
+        <p><a class="ex1" href="#">Este enlace cambia de color.</a></p>
+        <p><a class="ex2" href="#">Este enlace cambia el tamaño de la fuente.</a></p>
+        <p><a class="ex3" href="#">Este enlace cambia el color de fondo.</a></p>
+        <p><a class="ex4" href="#">Este enlace cambia la familia de fuentes.</a></p>
+        <p><a class="ex5" href="#">Este enlace cambia la decoración del texto.</a></p>
+      </div>
+
+      <div class="demo-grupo">
+        <h3>Ejemplo – Tooltip con :hover (span + div)</h3>
+        <span class="tooltip-trigger">¡Hover sobre mí!
+          <div class="tooltip-box">Lo mostraré al pasar el cursor</div>
+        </span>
+      </div>
+
+      <div class="demo-grupo">
+        <h3>Ejemplo – Menú desplegable con :hover</h3>
+        <div class="nav-demo">
+          <a href="#">Useless Link</a>
+          <ul class="nav-demo-ul">
+            <li>
+              <a href="#">Dropdown Link</a>
+              <ul>
+                <li><a href="#">Link 1</a></li>
+                <li><a href="#">Link 2</a></li>
+                <li><a href="#">Link 3</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="lab-footer">
+    <p>Laboratorio N° 10 — IESTP Misioneros Monfortianos 2026</p>
+  </footer>
+
+</body>
+</html>
